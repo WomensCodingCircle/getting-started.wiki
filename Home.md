@@ -1,6 +1,6 @@
 # Welcome to the getting-started wiki!
 
-This page is designed to provide a more detailed information on the "getting-started" GitHub repository.  Jennifer Yoon has started this wiki page.  Anyone else from Women's Coding Circle (WCC) are welcome to edit this content and add your own content.
+This page is designed to provide a more detailed information on the "getting-started" GitHub repository.  Anyone else from Women's Coding Circle (WCC) are welcome to edit this content and add your own content.
 
 ### HTML/CSS and Website Development - getting started.
 I will add a new page for website development getting started in a few weeks.
