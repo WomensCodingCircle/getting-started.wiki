@@ -9,7 +9,7 @@ In the mean time, you can view a working website that uses **CSS grid, float, an
 
 * [10SigmaRisk.com](http://10sigmarisk.com) 
 * [css file](http://10sigmarisk.com/10sr.css)
-* [html file](http://10sigmarisk.com/index.htm)
+* Or goto 10SigmaRisk.com and right click to "Save-As" and select "Webpage Complete" to download all files to your computer.
 
 You can change the content/text/images to you own selections and see what it looks like.  Change the background colors and see what changes.  You edit the .css file in a text editor and save the changes.  Then refresh the .htm file on your browser.  If you have both files open, you can swap back and forth as you try out different things on the .css file.
 -- Jennifer Yoon -- May 4, 2018
