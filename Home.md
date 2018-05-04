@@ -2,11 +2,10 @@
 
 This page is designed to provide a more detailed information on the "getting-started" GitHub repository.  Anyone from Women's Coding Circle (WCC) are welcome to edit this content and/or add your own content.
 
-### HTML/CSS and Website Development - getting started.
+### HTML-CSS - getting started.
 I will add a new page for website development getting started in a few weeks.
 
-This is a starter HTML page you can play around with. 
-[starter HTML page](https://github.com/WomensCodingCircle/getting-started/blob/master/WebDev-HTML-CSS)
+**starter.html** is for you to play around with. 
 
 In the mean time, you can view a working website that uses **CSS grid, float, and @media query**.  I worked on it in the past 2 months.  You are welcome to copy my html and css pages in order to study how I used CSS grid, float, and @media.  Be warned that this website does not have much content yet. :-P  It is getting started.  Also, I am still tweaking the html and css pages, so you may see changes in later versions.
 
