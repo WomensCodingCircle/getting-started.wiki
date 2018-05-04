@@ -5,7 +5,7 @@ This page is designed to provide a more detailed information on the "getting-sta
 ### HTML-CSS - getting started.
 I will add a new page for website development getting started in a few weeks.
 
-**starter.html** is for you to play around with. 
+**starter.html** is for you to play around with. [starter.html](https://github.com/WomensCodingCircle/getting-started/blob/master/HTML-CSS/starter.html)
 
 In the mean time, you can view a working website that uses **CSS grid, float, and @media query**.  I worked on it in the past 2 months.  You are welcome to copy my html and css pages in order to study how I used CSS grid, float, and @media.  Be warned that this website does not have much content yet. :-P  It is getting started.  Also, I am still tweaking the html and css pages, so you may see changes in later versions.
 
