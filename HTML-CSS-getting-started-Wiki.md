@@ -20,6 +20,13 @@ A real code editor that I like for HTML and CSS are **Notepad++** and **Visual S
   * [PyCharm by JetBrains](https://www.jetbrains.com/pycharm/)  The free version does not include useful scientific tools.
   * [Sublime Text](https://www.sublimetext.com/)
 
+However, if you are mainly coding in Python for Data Science, then you can't get around installing Anaconda3, in my view.  This includes Python 3.6 version, or whatever is latest.  (If you also need to have Python 2.7, then I would recommend installing Anaconda2 in a separate folder.  You can rename "python.exe" file in each folder to "python2.exe" and "python3.exe" or something similar.  Most editors will recognize the new .exe files if you type "python2" or "python3" in your terminal command line.)  Jupyter Notebook, which is included in the Anaconda installation, will be one of your top editors.  Jupyter also can run R and Julia codes.  But if R is your main coding language, I would also recommend installing **R Studio** in addition to Anaconda.  Anaconda also includes iPython shell.  I sometimes prefer this over Jupyter/iPython Notebooks, and you may too.  It's faster to load/start.  It comes with lots of commands to manipulate DOS or IOS file structure.  From a command line window, type "iPython".  
+
+  * [Anaconda 3 and 2 downloads ](https://www.anaconda.com/download/)  
+  * [R Studio download ](https://www.rstudio.com/products/rstudio/download/)
+  * [Julia is a relatively new language for crunching large data ](https://julialang.org/)
+  * [iPython Shell info](https://jakevdp.github.io/PythonDataScienceHandbook/01.05-ipython-and-shell-commands.html)
+
 #### YouTube CSS Grid, CSS Flexbox Videos
  
 I also studied Traversy Media's YouTube "crash courses" on CSS Grid and CSS Flexbox.  He also has a complete website tutorial using CSS Grid.  I recommend them very highly.  I watched them several times and reproduced several versions of his example website before working on my own.  YouTube video links below.
