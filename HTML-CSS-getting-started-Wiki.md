@@ -9,7 +9,15 @@ This is a live website that I have been working on.  It uses CSS Grid, Flexbox, 
 
 Try downloading it to your computer with "Save-As" and "Webpage Complete".  (Or equivalent commands in your browser.)  The 10sr.css file will be saved along with all images and fonts used by the index.htm file.  Try re-sizing your browser window and see how the 3-image blocks become 2-image blocks, then all vertical 1-image blocks.  The top navigation also goes from inline (horizontal) to block (vertical).  Open the .htm or .css file in a text editor and try changing things.  Save the changed file and refresh your browser.  See what has changed.  Try changing the background-color for a section.  Change the font styles.  Add your own text to the &lt;body&gt; section of index.htm.  See what it looks like in the browser.  Did it appear in the location and style you were expecting?  Remember to save your text file and refresh your browser to see your changes.  
 
-#### Editors - built-in text editors and HTML-CSS code editors
+### YouTube CSS Grid, CSS Flexbox Videos
+ 
+I also studied Traversy Media's YouTube "crash courses" on CSS Grid and CSS Flexbox.  He also has a complete website tutorial using CSS Grid.  I recommend them very highly.  I watched them several times and reproduced several versions of his example website before working on my own.  YouTube video links below.
+
+  * [Traversy Media, CSS Grid Layout Crash Course](https://www.youtube.com/watch?v=jV8B24rSN5o)
+  * [Traversy Media, Build a Responsive Grid CSS Website Layout From Scratch](https://www.youtube.com/watch?v=moBhzSC455o)
+  * [Traversy Media, Flexbox CSS in 20 Minutes](https://www.youtube.com/watch?v=JJSoEo8JSnc&t=663s)
+
+### Editors - built-in text editors and HTML-CSS code editors
 
 You can start with any built-in text editor.  On Windows computers, that will be **Notepad or Wordpad**, and on Macs that will be **TextEdit**.  The files need to be named *.html or *.htm for the HTML file, and *.css for the CSS file.  Most people use all lower case names with an underscore or a hyphen for multiple words.  File names are case sensitive in some situations.  "Portfolio.html" and "portfolio.html" may be considered different files.
 
@@ -18,7 +26,7 @@ A real code editor that I like for HTML and CSS are **Notepad++** and **Visual S
   * [Notepad++ ](https://notepad-plus-plus.org/)
   * [Visual Studio Code ](https://code.visualstudio.com/)
 
-#### Editors - mainly for Python or Data Science
+### Editors - mainly for Python or Data Science
 
 If you are mainly coding in Python, I recommend **VS Code** and **PyCharm**.  They have very different ways of running the code terminal/engine/instance.  I recommend trying both out for yourself. However, if you are mainly coding in Python for Data Science, then you can't get around installing **Anaconda3**, in my view.  This includes Python 3.6, or whatever is the latest.  Jupyter Notebook, which is included in Anaconda, will be one of your top editors.  Jupyter also can run R and Julia codes.  But if R is your main coding language, I would also recommend installing **R Studio** in addition to Anaconda.  Anaconda also includes iPython shell.  I sometimes prefer this over Jupyter/iPython Notebooks, and you may too.  It's faster to load/start.  It comes with lots of commands to manipulate DOS or IOS file structure.  The iPython shell saves all of the current session results, so you don't have to re-run prior cells again (which you have to in a Jupyter notebook).  It makes trying stuff out faster and easier.  From a DOS or Unix window, type "ipython".  
 
@@ -28,14 +36,6 @@ If you are mainly coding in Python, I recommend **VS Code** and **PyCharm**.  Th
   * [iPython Shell info](https://jakevdp.github.io/PythonDataScienceHandbook/01.05-ipython-and-shell-commands.html)
   * [PyCharm by JetBrains](https://www.jetbrains.com/pycharm/)  The free version does not include useful scientific tools.
   * [VS Code](https://code.visualstudio.com/)
-
-#### YouTube CSS Grid, CSS Flexbox Videos
- 
-I also studied Traversy Media's YouTube "crash courses" on CSS Grid and CSS Flexbox.  He also has a complete website tutorial using CSS Grid.  I recommend them very highly.  I watched them several times and reproduced several versions of his example website before working on my own.  YouTube video links below.
-
-  * [Traversy Media, CSS Grid Layout Crash Course](https://www.youtube.com/watch?v=jV8B24rSN5o)
-  * [Traversy Media, Build a Responsive Grid CSS Website Layout From Scratch](https://www.youtube.com/watch?v=moBhzSC455o)
-  * [Traversy Media, Flexbox CSS in 20 Minutes](https://www.youtube.com/watch?v=JJSoEo8JSnc&t=663s)
 
 I hope some of you found this useful.  
 -- Jennifer Yoon, May 9, 2018 --
