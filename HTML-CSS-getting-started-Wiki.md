@@ -15,7 +15,7 @@ Remember to save your text file and refresh your browser to see your edited chan
 
 A real code editor that I like for HTML and CSS are **Notepad++ and Visual Studio Code**.  Both are free.  Notepad++ is easier to use for first timers.  It can also print to a local printer and in color, which VS Code can't do (at least not yet).  Both can be used for other coding languages too.  Both have lots of 3rd party extensions you can add.  VS Code has a very large developer community, and does not have any annoying ads (or notices to upgrade to a Pro version).  It's similar to Sublime Text in reach, and may be overtaking Sublime Text in popularity, depending on who you talk to.  If you are mainly coding in Python, I recommend **VS Code and PyCharm**.  They have a very different way of running the code terminal/engine/instance.  I recommend trying both out for yourself.  
 
-  * [Noteoad++: ](https://notepad-plus-plus.org/)
+  * [Notepad++: ](https://notepad-plus-plus.org/)
   * [Visual Studio Code: ](https://code.visualstudio.com/)
-  * [PyCharm by JetBrains](https://www.jetbrains.com/pycharm/)  The free version seem to have ocassional ads.
+  * [PyCharm by JetBrains](https://www.jetbrains.com/pycharm/)  The free version seems to have occasional ads.
 
