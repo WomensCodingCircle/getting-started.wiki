@@ -1,1 +1,21 @@
-New subpage for HTML-CSS getting started.
+
+# Welcome to the HTML CSS getting started Wiki!
+
+### Working Example Website
+
+  [10SigmaRisk.com](http://10sigmarisk.com/index.htm) 
+
+This is a live website that I have been working on.  It uses CSS Grid, Flexbox, an image with Float and Float Clear, and @media quarries to resize the screen for a mobile phone in portrait and landscape modes.  
+
+Try downloading it to your computer with "Save-As" and "Webpage Complete".  (Or equivalent commands in your browser.)  The 10sr.css file will be saved along with all images and fonts used by the index.htm file.  Try re-sizing your browser window and see how the 3-image horizontal block sections become 2-image blocks, then a 1-image blocks.  The top navigation also goes from inline (horizontal) to block (vertical).  Open the .htm or .css file in a text editor and try changing things.  Save the file and refresh your browser.  See what has changed.  Try changing the background-color for a section.  Change the font styles.  Add your own text to the <body> section of index.htm.  See what it looks like in the browser.  Did it appear in the location and style you were expecting?
+
+#### Editors - built-in text and dedicated code editors
+
+Remember to save your text file and refresh your browser to see your edited changes.  You can start with any built-in text editor.  On Windows computers, that will be **Notepad or Wordpad**, and on Macs that will be **TextEdit**.  
+
+A real code editor that I like for HTML and CSS are **Notepad++ and Visual Studio Code**.  Both are free.  Notepad++ is easier to use for first timers.  It can also print to a local printer and in color, which VS Code can't do (at least not yet).  Both can be used for other coding languages too.  Both have lots of 3rd party extensions you can add.  VS Code has a very large developer community, and does not have any annoying ads (or notices to upgrade to a Pro version).  It's similar to Sublime Text in reach, and may be overtaking Sublime Text in popularity, depending on who you talk to.  If you are mainly coding in Python, I recommend **VS Code and PyCharm**.  They have a very different way of running the code terminal/engine/instance.  I recommend trying both out for yourself.  
+
+  * [Noteoad++: ](https://notepad-plus-plus.org/)
+  * [Visual Studio Code: ](https://code.visualstudio.com/)
+  * [PyCharm by JetBrains](https://www.jetbrains.com/pycharm/)  The free version seem to have ocassional ads.
+
