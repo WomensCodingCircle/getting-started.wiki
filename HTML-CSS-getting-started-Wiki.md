@@ -5,7 +5,7 @@
 
   * [10SigmaRisk.com ](http://10sigmarisk.com/index.htm) 
 
-This is a live website that I have been working on.  It uses CSS Grid, Flexbox, an image with Float and Float Clear, and @media quarries to resize the screen for a mobile phone in portrait and landscape modes.  
+This is a live website that I have been working on.  It uses CSS Grid, Flexbox, an image with Float and Float Clear, and @media quarries to resize the screen for a mobile phone in portrait and landscape modes.  (Sorry, not much content yet.  If you are interested in investing or financial risk, I will be slowly adding content to this site.)
 
 Try downloading it to your computer with "Save-As" and "Webpage Complete".  (Or equivalent commands in your browser.)  The 10sr.css file will be saved along with all images and fonts used by the index.htm file.  Try re-sizing your browser window and see how the 3-image horizontal block sections become 2-image blocks, then a 1-image blocks.  The top navigation also goes from inline (horizontal) to block (vertical).  Open the .htm or .css file in a text editor and try changing things.  Save the changed file and refresh your browser.  See what has changed.  Try changing the background-color for a section.  Change the font styles.  Add your own text to the &lt;body&gt; section of index.htm.  See what it looks like in the browser.  Did it appear in the location and style you were expecting?  Remember to save your text file and refresh your browser to see your changes.  
 
