@@ -1,6 +1,8 @@
 
 # Welcome to the HTML CSS getting started Wiki!
 
+This page provides supplementary information to the core content found in the /getting-started/HTML-CSS folder.  See link [HTML-CSS folder](https://github.com/WomensCodingCircle/getting-started/tree/master/HTML-CSS)
+
 ### Working Example Website
 
   * [10SigmaRisk.com ](http://10sigmarisk.com/index.htm) 
