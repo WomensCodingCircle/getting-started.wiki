@@ -17,6 +17,12 @@ I also studied Traversy Media's YouTube "crash courses" on CSS Grid and CSS Flex
   * [Traversy Media, Build a Responsive Grid CSS Website Layout From Scratch](https://www.youtube.com/watch?v=moBhzSC455o)
   * [Traversy Media, Flexbox CSS in 20 Minutes](https://www.youtube.com/watch?v=JJSoEo8JSnc&t=663s)
 
+### Why Use the CSS Grid
+
+Several different YouTube video speakers  recommend using CSS Grid to layout webpages.  It seems to have become the dominant standard around spring of 2017.  Float is mainly for laying out an image with text that flows around the image.  CSS Grid also seems to have replaced frameworks, such as Bootstrap, for about half of YouTubers.  I agree that it is best to try using CSS Grid first, before considering adding a framework.  
+
+The main argument is that any website that hires a web developer would want custom design elements and custom user interfaces.  Otherwise, many free (or cheap) templates are available for download.  And usually those custom elements are not that many for the vast majority of websites.  When using a framework,  the customized sections overwrites (cancels) all of formatting and commands from equivalent parts that are built into the framework.  And the other parts (generic parts) of the framework ends up not being used.  This was also my experience.  So linking to the framework's .css page only slows page load times.  Popular frameworks, such as Bootstrap, are cached on edge servers, but they still incur a minor hit to speed.  This is more so for mobile phone users when they are on slower connections.
+
 ### Editors - built-in text editors and HTML-CSS code editors
 
 You can start with any built-in text editor.  On Windows computers, that will be **Notepad or Wordpad**, and on Macs that will be **TextEdit**.  The files need to be named *.html or *.htm for the HTML file, and *.css for the CSS file.  Most people use all lower case names with an underscore or a hyphen for multiple words.  File names are case sensitive in some situations.  "Portfolio.html" and "portfolio.html" may be considered different files.
